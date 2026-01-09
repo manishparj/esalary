@@ -1,0 +1,1 @@
+CREATE TABLE salary_2019 (salary_id INT(3) auto_increment primary key) SELECT * from salary_2018 where paymonth=4
