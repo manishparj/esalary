@@ -8,7 +8,7 @@ if ($_SESSION['uid']=='')
 }
 @$payyear=$_REQUEST['payyear'];
 @$paymonth=$_REQUEST['salary_month'];
-$dbname = "salary_".$_SESSION['tablename']."";
+$dbname = "salary_".$payyear."";
 ?>
 
 <script type="text/JavaScript">

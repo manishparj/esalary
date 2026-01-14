@@ -9,7 +9,7 @@ if ($_SESSION['uid']=='')
 }
 @$no_of_fields=8;
 $payyear=$_REQUEST['payyear'];
-$dbname = "salary_".$_SESSION['tablename']."";
+$dbname = "salary_".$payyear."";
 if (isset($_GET["search"]))
 $search=$_GET["search"];
 else
